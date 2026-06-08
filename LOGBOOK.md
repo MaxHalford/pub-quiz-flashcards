@@ -4,6 +4,15 @@
 
 - Model: claude-haiku-4-5-20251001
 - Questions added: 0
+- Duration: 0m05s
+- Cost: $0.0194
+- Turns: 2
+- Tokens: 39284 input / 300 output
+
+## 2026-06-06 -- `the_guardian_weekly`
+
+- Model: claude-haiku-4-5-20251001
+- Questions added: 0
 - Duration: 0m07s
 - Cost: $0.0244
 - Turns: 3
