@@ -92,6 +92,16 @@
 
 ## 2026-05-30 -- `the_guardian_weekly`
 
+- Model: <synthetic>
+- Questions added: 0
+- Duration: 0m00s
+- Cost: $0.0000
+- Turns: 1
+- Tokens: 0 input / 0 output
+- Hiccups: session ended with error
+
+## 2026-05-30 -- `the_guardian_weekly`
+
 - Model: claude-haiku-4-5-20251001
 - Questions added: 0
 - Duration: 0m05s
