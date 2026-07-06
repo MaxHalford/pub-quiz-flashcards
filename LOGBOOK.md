@@ -1,5 +1,14 @@
 # Logbook
 
+## 2026-06-27 -- `the_guardian_weekly`
+
+- Model: claude-haiku-4-5-20251001
+- Questions added: 15
+- Duration: 0m09s
+- Cost: $0.0247
+- Turns: 3
+- Tokens: 60565 input / 639 output
+
 ## 2026-06-20 -- `the_guardian_weekly`
 
 - Model: claude-haiku-4-5-20251001
